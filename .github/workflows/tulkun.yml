@@ -1,0 +1,22 @@
+name: Update Tulkun
+
+on:
+  schedule:
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tulkun
+  cancel-in-progress: false
+
+jobs:
+  tulkun:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: PramudithaN/git-tulkun@v1
+        with:
+          view: side
+          window: annual
