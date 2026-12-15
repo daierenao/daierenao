@@ -2,7 +2,9 @@
 """Render a light/dark SVG card listing public projects the user contributed to.
 
 Public-only: private repositories are filtered out. Data comes from the GitHub
-GraphQL API (repositoriesContributedTo), using GITHUB_TOKEN in Actions.
+GraphQL API (repositoriesContributedTo + contributionsCollection), using
+GITHUB_TOKEN in Actions. Per-project counts sum public commits, issues, pull
+requests and pull request reviews across all contribution years.
 Usage: python3 scripts/contributed_projects.py [login]
 """
 
@@ -35,6 +37,39 @@ query($login: String!, $cursor: String) {
           description
           primaryLanguage { name color }
         }
+      }
+    }
+  }
+}
+"""
+
+YEARS_QUERY = """
+query($login: String!) {
+  user(login: $login) {
+    contributionsCollection { contributionYears }
+  }
+}
+"""
+
+CONTRIBUTIONS_QUERY = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
+    contributionsCollection(from: $from, to: $to) {
+      commitContributionsByRepository(maxRepositories: 100) {
+        repository { nameWithOwner isPrivate }
+        contributions(first: 1) { totalCount }
+      }
+      issueContributionsByRepository(maxRepositories: 100) {
+        repository { nameWithOwner isPrivate }
+        contributions(first: 1) { totalCount }
+      }
+      pullRequestContributionsByRepository(maxRepositories: 100) {
+        repository { nameWithOwner isPrivate }
+        contributions(first: 1) { totalCount }
+      }
+      pullRequestReviewContributionsByRepository(maxRepositories: 100) {
+        repository { nameWithOwner isPrivate }
+        contributions(first: 1) { totalCount }
       }
     }
   }
@@ -88,6 +123,42 @@ def fetch_stars(token, name_with_owner):
             time.sleep(1.5 * (attempt + 1))
 
 
+def fetch_contribution_counts(token):
+    """Sum public commit/issue/PR/review contributions per repository, all years."""
+    now = datetime.now(timezone.utc)
+    try:
+        data = graphql(token, YEARS_QUERY, {"login": LOGIN})
+        years = data["user"]["contributionsCollection"]["contributionYears"] or [now.year]
+    except Exception as exc:  # noqa: BLE001
+        print(f"Warning: could not load contribution years: {exc}")
+        years = [now.year]
+
+    counts = {}
+    fields = (
+        "commitContributionsByRepository",
+        "issueContributionsByRepository",
+        "pullRequestContributionsByRepository",
+        "pullRequestReviewContributionsByRepository",
+    )
+    for year in sorted(set(years)):
+        date_from = f"{year}-01-01T00:00:00Z"
+        date_to = now.strftime("%Y-%m-%dT%H:%M:%SZ") if year == now.year else f"{year}-12-31T23:59:59Z"
+        try:
+            data = graphql(token, CONTRIBUTIONS_QUERY, {"login": LOGIN, "from": date_from, "to": date_to})
+        except Exception as exc:  # noqa: BLE001
+            print(f"Warning: could not load contributions for {year}: {exc}")
+            continue
+        collection = data["user"]["contributionsCollection"]
+        for field in fields:
+            for entry in collection.get(field) or []:
+                repo = entry["repository"]
+                if repo.get("isPrivate"):
+                    continue
+                name = repo["nameWithOwner"]
+                counts[name] = counts.get(name, 0) + int(entry["contributions"]["totalCount"])
+    return counts
+
+
 def fetch_projects(token):
     projects = []
     cursor = None
@@ -106,6 +177,7 @@ def fetch_projects(token):
                     "stars": 0,
                     "language": lang.get("name") or "",
                     "color": lang.get("color") or "#8b949e",
+                    "contributions": 0,
                 }
             )
         if not conn["pageInfo"]["hasNextPage"]:
@@ -113,6 +185,18 @@ def fetch_projects(token):
         cursor = conn["pageInfo"]["endCursor"]
     for project in projects:
         project["stars"] = fetch_stars(token, project["name"])
+
+    # Counts are only attached to the public projects we list.
+    try:
+        counts = fetch_contribution_counts(token)
+    except Exception as exc:  # noqa: BLE001
+        print(f"Warning: could not load contribution counts: {exc}")
+        counts = {}
+    by_name = {project["name"].lower(): project for project in projects}
+    for name, count in counts.items():
+        project = by_name.get(name.lower())
+        if project:
+            project["contributions"] += count
     projects.sort(key=lambda p: (-p["stars"], p["name"].lower()))
     return projects
 
@@ -208,6 +292,12 @@ def render_svg(projects, theme_name):
     height = grid_y + rows * ROW_H + (rows - 1) * ROW_GAP + 42
 
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    total_contributions = sum(project["contributions"] for project in projects)
+
+    def count_label(n):
+        return f"{n:,} contribution" + ("" if n == 1 else "s")
+
+    max_count_width = max((text_width(count_label(p["contributions"]), 10) for p in projects), default=0)
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" '
         f'viewBox="0 0 {W} {height}" role="img" '
@@ -218,7 +308,8 @@ def render_svg(projects, theme_name):
         f'<text x="{PAD}" y="{title_y}" font-size="15.5" font-weight="700" '
         f'letter-spacing="1.6" fill="{theme["text"]}">CONTRIBUTED PROJECTS</text>',
         f'<text x="{W - PAD}" y="{title_y}" font-size="11.5" fill="{theme["muted"]}" '
-        f'text-anchor="end">{len(projects)} public project{"s" if len(projects) != 1 else ""}</text>',
+        f'text-anchor="end">{len(projects)} public project{"s" if len(projects) != 1 else ""} · '
+        f'{total_contributions:,} contributions</text>',
         f'<text x="{PAD}" y="{subtitle_y}" font-size="11.5" fill="{theme["muted"]}">'
         f"Open-source projects I've contributed to · public only, sorted by stars</text>",
         f'<line x1="{PAD}" y1="{divider_y}" x2="{W - PAD}" y2="{divider_y}" '
@@ -244,11 +335,13 @@ def render_svg(projects, theme_name):
         else:
             owner_show = display_owner
 
-        desc_max = COL_W - 22 - 12
+        desc_max = COL_W - 22 - 12 - max_count_width - 12
         desc = project["description"] or (project["language"] or "Public project")
         desc = " ".join(desc.split())
         desc_show = truncate(desc, 10, desc_max)
 
+        n = project["contributions"]
+        count_phrase = "" if n == 1 else "s"
         accent = project["color"]
         parts.extend(
             [
@@ -264,13 +357,16 @@ def render_svg(projects, theme_name):
                 f'<tspan fill="{theme["star"]}">★</tspan> {esc(stars_text)}</text>',
                 f'<text x="{x + 20:.1f}" y="{y + 33:.1f}" font-size="10" '
                 f'fill="{theme["muted"]}">{esc(desc_show)}</text>',
+                f'<text x="{x + COL_W - 12:.1f}" y="{y + 33:.1f}" font-size="10" '
+                f'fill="{theme["muted"]}" text-anchor="end">'
+                f'<tspan font-weight="600" fill="{theme["text"]}">{n:,}</tspan> contribution{count_phrase}</text>',
             ]
         )
 
     footer_y = height - 16
     parts.append(
         f'<text x="{PAD}" y="{footer_y}" font-size="10" fill="{theme["subtle"]}">'
-        f"Public contributions only · private repositories excluded</text>"
+        f"Public only · counts = commits + issues + PRs + reviews across all years · private excluded</text>"
     )
     parts.append(
         f'<text x="{W - PAD}" y="{footer_y}" font-size="10" fill="{theme["subtle"]}" '
