@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://github.com/daierenao/daierenao/blob/output/tulkun/tulkun.gif">
-    <img src="https://raw.githubusercontent.com/daierenao/daierenao/output/tulkun/share-card.png" width="640" alt="My annual contribution Tulkun" />
-  </a>
+  <img src="https://raw.githubusercontent.com/daierenao/daierenao/output/tulkun/tulkun.gif" width="640" alt="My annual contribution Tulkun" />
 </p>
 
 <p align="center">
