@@ -2,13 +2,13 @@
 <title id="title">Public projects contributed to by daierenao</title>
 <desc id="desc">anomalyco/opencode, n8n-io/n8n, langgenius/dify, google-gemini/gemini-cli, OpenHands/OpenHands, bytedance/deer-flow, cline/cline, alibaba/open-code-review, AstrBotDevs/AstrBot, HKUDS/LightRAG, CopilotKit/CopilotKit, labring/FastGPT, langbot-app/LangBot, The-PR-Agent/pr-agent, web-infra-dev/midscene, Arize-ai/phoenix, Tencent/BrowserSkill, Tencent/AI-Infra-Guard, apache/maka, iflytek/astron-rpa, modelscope/evalscope, UKGovernmentBEIS/inspect_ai, i-am-bee/beeai-framework, apache/flink-agents, OpenHands/extensions, PHLIH/polycode-hub</desc>
 <text x="26" y="40" font-size="15.5" font-weight="700" letter-spacing="1.6" fill="#1f2328">CONTRIBUTED PROJECTS</text>
-<text x="824" y="40" font-size="11.5" fill="#656d76" text-anchor="end">26 public projects · 61 contributions</text>
+<text x="824" y="40" font-size="11.5" fill="#656d76" text-anchor="end">26 public projects · 62 contributions</text>
 <text x="26" y="58" font-size="11.5" fill="#656d76">Open-source projects I've contributed to · public only, sorted by stars</text>
 <line x1="26" y1="72" x2="824" y2="72" stroke="#d8dee4" stroke-width="1"/>
 <rect x="26.0" y="86.0" width="391.0" height="42" rx="9" fill="#f6f8fa" stroke="#e4e9ee" stroke-width="1"/>
 <rect x="35.0" y="97.0" width="3.5" height="20" rx="1.75" fill="#dea584"/>
 <text x="46.0" y="103.0" font-size="12.5" fill="#1f2328"><tspan fill="#656d76">anomalyco/</tspan><tspan font-weight="600">opencode</tspan></text>
-<text x="405.0" y="103.0" font-size="10.5" fill="#656d76" text-anchor="end"><tspan fill="#bf8700">★</tspan> 233k</text>
+<text x="405.0" y="103.0" font-size="10.5" fill="#656d76" text-anchor="end"><tspan fill="#bf8700">★</tspan> 234k</text>
 <text x="46.0" y="119.0" font-size="10" fill="#656d76">The open source coding agent.</text>
 <text x="405.0" y="119.0" font-size="10" fill="#656d76" text-anchor="end"><tspan font-weight="600" fill="#1f2328">3</tspan> contributions</text>
 <rect x="433.0" y="86.0" width="391.0" height="42" rx="9" fill="#f6f8fa" stroke="#e4e9ee" stroke-width="1"/>
@@ -80,7 +80,7 @@
 <rect x="26.0" y="374.0" width="391.0" height="42" rx="9" fill="#f6f8fa" stroke="#e4e9ee" stroke-width="1"/>
 <rect x="35.0" y="385.0" width="3.5" height="20" rx="1.75" fill="#3572A5"/>
 <text x="46.0" y="391.0" font-size="12.5" fill="#1f2328"><tspan fill="#656d76">langbot-app/</tspan><tspan font-weight="600">LangBot</tspan></text>
-<text x="405.0" y="391.0" font-size="10.5" fill="#656d76" text-anchor="end"><tspan fill="#bf8700">★</tspan> 25.2k</text>
+<text x="405.0" y="391.0" font-size="10.5" fill="#656d76" text-anchor="end"><tspan fill="#bf8700">★</tspan> 25.4k</text>
 <text x="46.0" y="407.0" font-size="10" fill="#656d76">AI agents that work in your chats - 让 AI 在对话里干活…</text>
 <text x="405.0" y="407.0" font-size="10" fill="#656d76" text-anchor="end"><tspan font-weight="600" fill="#1f2328">3</tspan> contributions</text>
 <rect x="433.0" y="374.0" width="391.0" height="42" rx="9" fill="#f6f8fa" stroke="#e4e9ee" stroke-width="1"/>
@@ -134,7 +134,7 @@
 <rect x="433.0" y="566.0" width="391.0" height="42" rx="9" fill="#f6f8fa" stroke="#e4e9ee" stroke-width="1"/>
 <rect x="442.0" y="577.0" width="3.5" height="20" rx="1.75" fill="#3572A5"/>
 <text x="453.0" y="583.0" font-size="12.5" fill="#1f2328"><tspan fill="#656d76">UKGovernmentBEIS/</tspan><tspan font-weight="600">inspect_ai</tspan></text>
-<text x="812.0" y="583.0" font-size="10.5" fill="#656d76" text-anchor="end"><tspan fill="#bf8700">★</tspan> 3.5k</text>
+<text x="812.0" y="583.0" font-size="10.5" fill="#656d76" text-anchor="end"><tspan fill="#bf8700">★</tspan> 3.6k</text>
 <text x="453.0" y="599.0" font-size="10" fill="#656d76">Inspect: A framework for large language model evaluat…</text>
 <text x="812.0" y="599.0" font-size="10" fill="#656d76" text-anchor="end"><tspan font-weight="600" fill="#1f2328">1</tspan> contribution</text>
 <rect x="26.0" y="614.0" width="391.0" height="42" rx="9" fill="#f6f8fa" stroke="#e4e9ee" stroke-width="1"/>
@@ -148,7 +148,7 @@
 <text x="453.0" y="631.0" font-size="12.5" fill="#1f2328"><tspan fill="#656d76">apache/</tspan><tspan font-weight="600">flink-agents</tspan></text>
 <text x="812.0" y="631.0" font-size="10.5" fill="#656d76" text-anchor="end"><tspan fill="#bf8700">★</tspan> 504</text>
 <text x="453.0" y="647.0" font-size="10" fill="#656d76">Flink Agents is an Agentic AI framework based on Apac…</text>
-<text x="812.0" y="647.0" font-size="10" fill="#656d76" text-anchor="end"><tspan font-weight="600" fill="#1f2328">3</tspan> contributions</text>
+<text x="812.0" y="647.0" font-size="10" fill="#656d76" text-anchor="end"><tspan font-weight="600" fill="#1f2328">4</tspan> contributions</text>
 <rect x="26.0" y="662.0" width="391.0" height="42" rx="9" fill="#f6f8fa" stroke="#e4e9ee" stroke-width="1"/>
 <rect x="35.0" y="673.0" width="3.5" height="20" rx="1.75" fill="#f1e05a"/>
 <text x="46.0" y="679.0" font-size="12.5" fill="#1f2328"><tspan fill="#656d76">OpenHands/</tspan><tspan font-weight="600">extensions</tspan></text>
@@ -162,5 +162,5 @@
 <text x="453.0" y="695.0" font-size="10" fill="#656d76">TypeScript</text>
 <text x="812.0" y="695.0" font-size="10" fill="#656d76" text-anchor="end"><tspan font-weight="600" fill="#1f2328">4</tspan> contributions</text>
 <text x="26" y="730" font-size="10" fill="#8c959f">Public only · counts = commits + issues + PRs + reviews across all years · private excluded</text>
-<text x="824" y="730" font-size="10" fill="#8c959f" text-anchor="end">Updated 2026-12-16 UTC</text>
+<text x="824" y="730" font-size="10" fill="#8c959f" text-anchor="end">Updated 2026-12-17 UTC</text>
 </svg>
