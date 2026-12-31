@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="1322" viewBox="0 0 850 1322" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
 <title id="title">Public projects contributed to by daierenao</title>
-<desc id="desc">openclaw/openclaw, anomalyco/opencode, firecrawl/firecrawl, n8n-io/n8n, langgenius/dify, google-gemini/gemini-cli, infiniflow/ragflow, OpenHands/OpenHands, bytedance/deer-flow, cline/cline, Mintplex-Labs/anything-llm, alibaba/open-code-review, AstrBotDevs/AstrBot, HKUDS/LightRAG, CopilotKit/CopilotKit, langchain-ai/deepagents, labring/FastGPT, promptfoo/promptfoo, langbot-app/LangBot, ag-ui-protocol/ag-ui, pydantic/pydantic-ai, The-PR-Agent/pr-agent, web-infra-dev/midscene, microsoft/FreeHand, TencentCloud/Octop, Arize-ai/phoenix, elie222/rakazo, trailhq/Trail-Code, Tencent/BrowserSkill, MervinPraison/PraisonAI, agegr/pi-web, google/adk-go, n8n-io/nod, Tencent/AI-Infra-Guard, lymvista/DeskDive, apache/maka, t8y2/motty, iflytek/astron-rpa, nano-muse/nanoMuse, modelscope/evalscope, UKGovernmentBEIS/inspect_ai, i-am-bee/beeai-framework, stacklok/toolhive, mozilla-ai/any-llm, pingdotgg/t3os, apache/flink-agentic-streams, OpenHands/extensions, cline/marketplace, PHLIH/polycode-hub</desc>
+<desc id="desc">openclaw/openclaw, anomalyco/opencode, firecrawl/firecrawl, n8n-io/n8n, langgenius/dify, google-gemini/gemini-cli, infiniflow/ragflow, OpenHands/OpenHands, bytedance/deer-flow, cline/cline, Mintplex-Labs/anything-llm, alibaba/open-code-review, AstrBotDevs/AstrBot, HKUDS/LightRAG, CopilotKit/CopilotKit, langchain-ai/deepagents, labring/FastGPT, promptfoo/promptfoo, langbot-app/LangBot, ag-ui-protocol/ag-ui, pydantic/pydantic-ai, The-PR-Agent/pr-agent, web-infra-dev/midscene, microsoft/FreeHand, TencentCloud/Octop, Arize-ai/phoenix, elie222/rakazo, trailhq/Trail-Code, Tencent/BrowserSkill, MervinPraison/PraisonAI, agegr/pi-web, google/adk-go, n8n-io/nod, Tencent/AI-Infra-Guard, lymvista/DeskDive, t8y2/motty, apache/maka, iflytek/astron-rpa, nano-muse/nanoMuse, modelscope/evalscope, UKGovernmentBEIS/inspect_ai, i-am-bee/beeai-framework, stacklok/toolhive, mozilla-ai/any-llm, pingdotgg/t3os, apache/flink-agentic-streams, OpenHands/extensions, cline/marketplace, PHLIH/polycode-hub</desc>
 <text x="26" y="40" font-size="15.5" font-weight="700" letter-spacing="1.6" fill="#e6edf3">CONTRIBUTED PROJECTS</text>
-<text x="824" y="40" font-size="11.5" fill="#9198a1" text-anchor="end">49 public projects · 190 contributions</text>
+<text x="824" y="40" font-size="11.5" fill="#9198a1" text-anchor="end">49 public projects · 191 contributions</text>
 <text x="26" y="58" font-size="11.5" fill="#9198a1">Open-source projects I've contributed to · public only, sorted by stars</text>
 <line x1="26" y1="72" x2="824" y2="72" stroke="#30363d" stroke-width="1"/>
 <rect x="26.0" y="86.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -20,7 +20,7 @@
 <rect x="26.0" y="134.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="145.0" width="3.5" height="20" rx="1.75" fill="#3178c6"/>
 <text x="46.0" y="151.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">firecrawl/</tspan><tspan font-weight="600">firecrawl</tspan></text>
-<text x="405.0" y="151.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 226k</text>
+<text x="405.0" y="151.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 227k</text>
 <text x="46.0" y="167.0" font-size="10" fill="#9198a1">Firecrawl is the knowledge infrastructure to make y…</text>
 <text x="405.0" y="167.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">5</tspan> contributions</text>
 <rect x="433.0" y="134.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -44,7 +44,7 @@
 <rect x="26.0" y="230.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="241.0" width="3.5" height="20" rx="1.75" fill="#00ADD8"/>
 <text x="46.0" y="247.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">infiniflow/</tspan><tspan font-weight="600">ragflow</tspan></text>
-<text x="405.0" y="247.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 96.8k</text>
+<text x="405.0" y="247.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 97.3k</text>
 <text x="46.0" y="263.0" font-size="10" fill="#9198a1">RAGFlow is an agent-native database: a Retrieval-Au…</text>
 <text x="405.0" y="263.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">3</tspan> contributions</text>
 <rect x="433.0" y="230.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -56,13 +56,13 @@
 <rect x="26.0" y="278.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="289.0" width="3.5" height="20" rx="1.75" fill="#3572A5"/>
 <text x="46.0" y="295.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">bytedance/</tspan><tspan font-weight="600">deer-flow</tspan></text>
-<text x="405.0" y="295.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 87.6k</text>
+<text x="405.0" y="295.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 87.9k</text>
 <text x="46.0" y="311.0" font-size="10" fill="#9198a1">An open-source long-horizon SuperAgent harness tha…</text>
 <text x="405.0" y="311.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">7</tspan> contributions</text>
 <rect x="433.0" y="278.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="442.0" y="289.0" width="3.5" height="20" rx="1.75" fill="#3178c6"/>
 <text x="453.0" y="295.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">cline/</tspan><tspan font-weight="600">cline</tspan></text>
-<text x="812.0" y="295.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 72.4k</text>
+<text x="812.0" y="295.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 72.5k</text>
 <text x="453.0" y="311.0" font-size="10" fill="#9198a1">Autonomous coding agent as an SDK, IDE extension, or…</text>
 <text x="812.0" y="311.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">4</tspan> contributions</text>
 <rect x="26.0" y="326.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -74,7 +74,7 @@
 <rect x="433.0" y="326.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="442.0" y="337.0" width="3.5" height="20" rx="1.75" fill="#00ADD8"/>
 <text x="453.0" y="343.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">alibaba/</tspan><tspan font-weight="600">open-code-review</tspan></text>
-<text x="812.0" y="343.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 62.3k</text>
+<text x="812.0" y="343.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 62.4k</text>
 <text x="453.0" y="359.0" font-size="10" fill="#9198a1">Secure, fast, efficient, battle-tested at Alibaba&#x27;s sc…</text>
 <text x="812.0" y="359.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">1</tspan> contribution</text>
 <rect x="26.0" y="374.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -110,13 +110,13 @@
 <rect x="433.0" y="470.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="442.0" y="481.0" width="3.5" height="20" rx="1.75" fill="#3178c6"/>
 <text x="453.0" y="487.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">promptfoo/</tspan><tspan font-weight="600">promptfoo</tspan></text>
-<text x="812.0" y="487.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 29k</text>
+<text x="812.0" y="487.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 29.1k</text>
 <text x="453.0" y="503.0" font-size="10" fill="#9198a1">Test your prompts, agents, and RAGs. Red teaming/p…</text>
 <text x="812.0" y="503.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">2</tspan> contributions</text>
 <rect x="26.0" y="518.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="529.0" width="3.5" height="20" rx="1.75" fill="#3572A5"/>
 <text x="46.0" y="535.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">langbot-app/</tspan><tspan font-weight="600">LangBot</tspan></text>
-<text x="405.0" y="535.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 28k</text>
+<text x="405.0" y="535.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 28.2k</text>
 <text x="46.0" y="551.0" font-size="10" fill="#9198a1">AI agents that work in your chats - 让 AI 在对话里干活…</text>
 <text x="405.0" y="551.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">3</tspan> contributions</text>
 <rect x="433.0" y="518.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -146,7 +146,7 @@
 <rect x="433.0" y="614.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="442.0" y="625.0" width="3.5" height="20" rx="1.75" fill="#3572A5"/>
 <text x="453.0" y="631.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">microsoft/</tspan><tspan font-weight="600">FreeHand</tspan></text>
-<text x="812.0" y="631.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 15.2k</text>
+<text x="812.0" y="631.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 15.5k</text>
 <text x="453.0" y="647.0" font-size="10" fill="#9198a1">The bitter lesson, applied to agent harnesses: preset…</text>
 <text x="812.0" y="647.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">1</tspan> contribution</text>
 <rect x="26.0" y="662.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -164,7 +164,7 @@
 <rect x="26.0" y="710.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="721.0" width="3.5" height="20" rx="1.75" fill="#3178c6"/>
 <text x="46.0" y="727.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">elie222/</tspan><tspan font-weight="600">rakazo</tspan></text>
-<text x="405.0" y="727.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 12.8k</text>
+<text x="405.0" y="727.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 12.9k</text>
 <text x="46.0" y="743.0" font-size="10" fill="#9198a1">Open-source Grok Bot alternative. Choose your own…</text>
 <text x="405.0" y="743.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">8</tspan> contributions</text>
 <rect x="433.0" y="710.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -182,13 +182,13 @@
 <rect x="433.0" y="758.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="442.0" y="769.0" width="3.5" height="20" rx="1.75" fill="#3572A5"/>
 <text x="453.0" y="775.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">MervinPraison/</tspan><tspan font-weight="600">PraisonAI</tspan></text>
-<text x="812.0" y="775.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 10.6k</text>
+<text x="812.0" y="775.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 10.7k</text>
 <text x="453.0" y="791.0" font-size="10" fill="#9198a1">Open-source Python framework for AI agent teams.…</text>
 <text x="812.0" y="791.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">9</tspan> contributions</text>
 <rect x="26.0" y="806.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="817.0" width="3.5" height="20" rx="1.75" fill="#3178c6"/>
 <text x="46.0" y="823.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">agegr/</tspan><tspan font-weight="600">pi-web</tspan></text>
-<text x="405.0" y="823.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 9.8k</text>
+<text x="405.0" y="823.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 9.9k</text>
 <text x="46.0" y="839.0" font-size="10" fill="#9198a1">Web UI for the pi coding agent</text>
 <text x="405.0" y="839.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">5</tspan> contributions</text>
 <rect x="433.0" y="806.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -212,21 +212,21 @@
 <rect x="26.0" y="902.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="913.0" width="3.5" height="20" rx="1.75" fill="#dea584"/>
 <text x="46.0" y="919.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">lymvista/</tspan><tspan font-weight="600">DeskDive</tspan></text>
-<text x="405.0" y="919.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 7.1k</text>
+<text x="405.0" y="919.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 7.4k</text>
 <text x="46.0" y="935.0" font-size="10" fill="#9198a1">Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB…</text>
 <text x="405.0" y="935.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">2</tspan> contributions</text>
 <rect x="433.0" y="902.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
-<rect x="442.0" y="913.0" width="3.5" height="20" rx="1.75" fill="#dea584"/>
-<text x="453.0" y="919.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">apache/</tspan><tspan font-weight="600">maka</tspan></text>
-<text x="812.0" y="919.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 6.2k</text>
-<text x="453.0" y="935.0" font-size="10" fill="#9198a1">Apache Maka (Incubating) is a high-performance agen…</text>
-<text x="812.0" y="935.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">10</tspan> contributions</text>
+<rect x="442.0" y="913.0" width="3.5" height="20" rx="1.75" fill="#00ADD8"/>
+<text x="453.0" y="919.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">t8y2/</tspan><tspan font-weight="600">motty</tspan></text>
+<text x="812.0" y="919.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 6.4k</text>
+<text x="453.0" y="935.0" font-size="10" fill="#9198a1">SSH, SFTP, port forwarding, VNC/RDP, AI assistant…</text>
+<text x="812.0" y="935.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">18</tspan> contributions</text>
 <rect x="26.0" y="950.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
-<rect x="35.0" y="961.0" width="3.5" height="20" rx="1.75" fill="#00ADD8"/>
-<text x="46.0" y="967.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">t8y2/</tspan><tspan font-weight="600">motty</tspan></text>
-<text x="405.0" y="967.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 6.1k</text>
-<text x="46.0" y="983.0" font-size="10" fill="#9198a1">SSH, SFTP, port forwarding, VNC/RDP, AI assistant…</text>
-<text x="405.0" y="983.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">17</tspan> contributions</text>
+<rect x="35.0" y="961.0" width="3.5" height="20" rx="1.75" fill="#dea584"/>
+<text x="46.0" y="967.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">apache/</tspan><tspan font-weight="600">maka</tspan></text>
+<text x="405.0" y="967.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 6.2k</text>
+<text x="46.0" y="983.0" font-size="10" fill="#9198a1">Apache Maka (Incubating) is a high-performance agen…</text>
+<text x="405.0" y="983.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">10</tspan> contributions</text>
 <rect x="433.0" y="950.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="442.0" y="961.0" width="3.5" height="20" rx="1.75" fill="#3572A5"/>
 <text x="453.0" y="967.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">iflytek/</tspan><tspan font-weight="600">astron-rpa</tspan></text>
@@ -236,7 +236,7 @@
 <rect x="26.0" y="998.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="1009.0" width="3.5" height="20" rx="1.75" fill="#A97BFF"/>
 <text x="46.0" y="1015.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">nano-muse/</tspan><tspan font-weight="600">nanoMuse</tspan></text>
-<text x="405.0" y="1015.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 5.1k</text>
+<text x="405.0" y="1015.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 5.2k</text>
 <text x="46.0" y="1031.0" font-size="10" fill="#9198a1">nanoMuse: an open-source personal agent for every d…</text>
 <text x="405.0" y="1031.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">2</tspan> contributions</text>
 <rect x="433.0" y="998.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -272,7 +272,7 @@
 <rect x="26.0" y="1142.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
 <rect x="35.0" y="1153.0" width="3.5" height="20" rx="1.75" fill="#3572A5"/>
 <text x="46.0" y="1159.0" font-size="12.5" fill="#e6edf3"><tspan fill="#9198a1">pingdotgg/</tspan><tspan font-weight="600">t3os</tspan></text>
-<text x="405.0" y="1159.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 1.9k</text>
+<text x="405.0" y="1159.0" font-size="10.5" fill="#9198a1" text-anchor="end"><tspan fill="#e3b341">★</tspan> 2k</text>
 <text x="46.0" y="1175.0" font-size="10" fill="#9198a1">An OS for your agents. Pretty sloppy. Early alpha. Be…</text>
 <text x="405.0" y="1175.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">1</tspan> contribution</text>
 <rect x="433.0" y="1142.0" width="391.0" height="42" rx="9" fill="#161b22" stroke="#262c36" stroke-width="1"/>
@@ -300,5 +300,5 @@
 <text x="46.0" y="1271.0" font-size="10" fill="#9198a1">TypeScript</text>
 <text x="405.0" y="1271.0" font-size="10" fill="#9198a1" text-anchor="end"><tspan font-weight="600" fill="#e6edf3">4</tspan> contributions</text>
 <text x="26" y="1306" font-size="10" fill="#6e7681">Public only · counts = commits + issues + PRs + reviews across all years · private excluded</text>
-<text x="824" y="1306" font-size="10" fill="#6e7681" text-anchor="end">Updated 2026-12-30 UTC</text>
+<text x="824" y="1306" font-size="10" fill="#6e7681" text-anchor="end">Updated 2026-12-31 UTC</text>
 </svg>
